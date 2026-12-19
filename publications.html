@@ -4,30 +4,49 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Academic website of Yu Wang, researcher in hillslope mechanics, landslides and cascading geohazards.">
-<meta name="theme-color" content="#f6f7f3">
+<meta name="theme-color" content="#fafbf8">
 <title>Publications | Yu Wang</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,48,400;0,48,500;0,48,600;1,48,400;1,48,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=terrain">
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap mast">
-  <a class="brand" href="index.html"><span aria-hidden="true">YW</span> Yu Wang</a>
-  <nav aria-label="Main navigation">
+<header class="mast">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><svg class="logo" aria-hidden="true" viewBox="0 0 54 42" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M2 31 16 15l4 4L31 5l20 26M5 35c14-1 13-9 24-10 10-1 13 6 22 6M13 38c10-3 12-10 22-8 7 1 9 5 15 5M24 39c7-6 10-5 19 0M20 19l9-3 2 3 6-6"/>
+        <circle cx="10" cy="8" r="3.6" fill="#b48646" stroke="none"/>
+      </svg>Yu Wang</a>
+    <button class="toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu<span></span></button>
+    <nav id="navigation" aria-label="Main navigation">
     <a href="index.html">Research</a>
     <a href="publications.html" aria-current="page">Publications</a>
     <a href="code.html">Code &amp; outreach</a>
     <a href="Yu-Wang-CV.pdf?v=f7e8e901" target="_blank" rel="noopener" aria-label="CV (PDF)">CV</a>
-    <a href="contact.html" class="contact-link">Contact</a>
-  </nav>
+    <a href="contact.html" class="contact-link"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.3"/><path d="m3 6 9 7 9-7"/></svg>Contact</a>
+    </nav>
+  </div>
 </header>
 <main id="main">
-  <section id="publications" class="wrap section">
-    <h1 class="page-title">Publications</h1>
-    <a href="https://scholar.google.com/citations?hl=en&amp;user=0fkoAwwAAAAJ">Google Scholar</a>
-    <h2 style="margin: 2.5rem 0 1rem; font-size: clamp(2rem,4vw,3rem)">Journal articles</h2>
+  <div class="terrain">
+    <div class="wrap page-head">
+      <h1>Publications</h1>
+      <a class="feature-link" href="https://scholar.google.com/citations?hl=en&amp;user=0fkoAwwAAAAJ"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v5q6 5 12 0v-5m4-2v7"/></svg>Google Scholar</a>
+    </div>
+  </div>
+  <div id="publications" class="wrap">
+    <div class="filters" role="group" aria-label="Filter publications" hidden>
+      <button type="button" aria-pressed="true" data-filter="all">All works</button>
+    <button type="button" aria-pressed="false" data-filter="journal">Articles</button>
+    <button type="button" aria-pressed="false" data-filter="preprints">Preprints &amp; manuscripts</button>
+    <button type="button" aria-pressed="false" data-filter="conference">Conferences</button>
+    <button type="button" aria-pressed="false" data-filter="thesis">Thesis</button>
+    </div>
+    <p class="sr-only" aria-live="polite" id="status"></p>
+    <section class="results" data-category="journal">
+    <h2>Journal articles</h2>
     <div class="pub">
       <p class="pub-meta"><strong>2026</strong><span>Journal article</span></p>
       <div><h3><a href="https://doi.org/10.1038/s43247-026-03492-1">New and existing settlements built on hillslopes weakened by the 2023 Kahramanmaraş earthquake sequence</a></h3>
@@ -89,7 +108,9 @@
         <div class="pub-links"><a href="https://doi.org/10.19509/j.cnki.dzkq.2020.0109">Article / DOI</a></div>
       </div>
     </article>
-    <h2 style="margin: 2.5rem 0 1rem; font-size: clamp(2rem,4vw,3rem)">Preprints and manuscripts</h2>
+      </section>
+  <section class="results" data-category="preprints">
+    <h2>Preprints and manuscripts</h2>
     <article class="pub">
       <p class="pub-meta"><strong>2026</strong><span>Preprint</span></p>
       <div>
@@ -117,7 +138,9 @@
 
       </div>
     </article>
-    <h2 style="margin: 2.5rem 0 1rem; font-size: clamp(2rem,4vw,3rem)">Conferences and reports</h2>
+      </section>
+  <section class="results" data-category="conference">
+    <h2>Conferences and reports</h2>
     <article class="pub">
       <p class="pub-meta"><strong>2026</strong><span>Oral presentation</span></p>
       <div>
@@ -170,7 +193,9 @@
         <div class="pub-links"><a href="https://meetingorganizer.copernicus.org/EGU24/EGU24-20566.html">Abstract</a></div>
       </div>
     </article>
-    <h2 style="margin: 2.5rem 0 1rem; font-size: clamp(2rem,4vw,3rem)">Doctoral thesis</h2>
+      </section>
+  <section class="results" data-category="thesis">
+    <h2>Doctoral thesis</h2>
     <div class="pub">
       <p class="pub-meta"><strong>2026</strong><span>Doctoral thesis</span></p>
       <div><h3><a href="https://www.utwente.nl/en/itc/about-itc/news-events/events/2026/11/1209946/phd-defence-yu-wang-assessing-hillslope-strength-evolution-and-cascading-landslide-hazards-under-seismic-and-hydrological-forcing">Assessing Hillslope Strength Evolution and Cascading Landslide Hazards under Seismic and Hydrological Forcing</a></h3>
@@ -178,7 +203,18 @@
       <div class="pub-links"><a href="https://www.utwente.nl/en/itc/about-itc/news-events/events/2026/11/1209946/phd-defence-yu-wang-assessing-hillslope-strength-evolution-and-cascading-landslide-hazards-under-seismic-and-hydrological-forcing">Defence &amp; thesis summary</a></div></div>
     </div>
   </section>
+  </div>
 </main>
-<footer><div class="wrap foot"><span>© 2026 Yu Wang</span><a href="index.html">Research</a></div></footer>
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Yu Wang</span>
+    <div>
+      <a href="https://scholar.google.com/citations?hl=en&amp;user=0fkoAwwAAAAJ">Google Scholar</a>
+      <a href="https://github.com/11boss-Wang">GitHub</a>
+      <a href="mailto:y.wang-10@utwente.nl">Email</a>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script>
 </body>
 </html>
